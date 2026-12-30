@@ -193,12 +193,12 @@ public class GameManagerScript : MonoBehaviour
         }
     }
 
-    public void PlayerCach(GameObject player) // ISTO NAO ERA PARA ESTAR AQUI LEIA A Comment de baixo
+    public void PlayerCach(GameObject player)
     {
         StartCoroutine(PlayerLegs(player));
     }
 
-    public IEnumerator PlayerLegs(GameObject player) // isto ta aqui pq a ana n quis arranjar uma animação, a escala dela, tava toda bugada, eu n tenho de a aturar ent tive de mudar a scale by code, for the sake of the game
+    public IEnumerator PlayerLegs(GameObject player) // Fixes the player scale from code during the legs animation
     {
         Vector2 scale = player.transform.localScale;
         moveScript.enabled = false;
